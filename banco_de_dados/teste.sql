@@ -1,5 +1,9 @@
 USE sistema_ingressos;
 
+--docker compose --env-file senhas.env exec db sh -c 'mariadb -u root -p"$MARIADB_ROOT_PASSWORD" -e "USE sistema_ingressos; 
+--aqui vcê já pode fazer os testes
+
+
 INSERT INTO USUARIO (nome_usuario, email_usuario, senha_usuario, tipo_usuario) VALUES
   ('Org Teste',  'org@teste.com',  'hash1', 'organizador'),
   ('Prom Teste', 'prom@teste.com', 'hash2', 'promotor'),
